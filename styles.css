@@ -1,0 +1,191 @@
+/* ===== Базовые настройки ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #ffffff;
+  --color-text: #1f2933;
+  --color-muted: #5b6b7b;
+  --color-accent: #2f6fb0;
+  --color-accent-dark: #245a91;
+  --color-border: #e3e8ee;
+  --color-card-bg: #f7f9fc;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Шапка ===== */
+.header {
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+}
+
+.header__inner {
+  padding: 32px 20px 24px;
+}
+
+.header__name {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.header__subtitle {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+/* ===== Навигация ===== */
+.nav {
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px 0;
+}
+
+.nav__btn {
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav__btn:hover {
+  color: var(--color-accent);
+}
+
+.nav__btn.is-active {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+/* ===== Основной контент ===== */
+.main {
+  padding: 40px 0;
+}
+
+.section {
+  display: none;
+}
+
+.section.is-active {
+  display: block;
+}
+
+.section__title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.section__text {
+  color: var(--color-text);
+  margin-bottom: 14px;
+  max-width: 70ch;
+}
+
+/* ===== Карточки ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card__label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.card__value {
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+/* ===== Подвал ===== */
+.footer {
+  border-top: 1px solid var(--color-border);
+  padding: 20px 0;
+  margin-top: 20px;
+}
+
+.footer__text {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  text-align: center;
+}
+
+/* ===== Адаптация под мобильные ===== */
+@media (max-width: 640px) {
+  .header__name {
+    font-size: 1.3rem;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav__btn {
+    width: 100%;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+    border-left: 2px solid transparent;
+    padding: 10px 8px;
+  }
+
+  .nav__btn.is-active {
+    border-bottom-color: var(--color-border);
+    border-left-color: var(--color-accent);
+    background-color: var(--color-card-bg);
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

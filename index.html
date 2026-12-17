@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Амбарцумян Саргис Эдгарович — сайт-визитка</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <div class="header__info">
+        <h1 class="header__name">Амбарцумян Саргис Эдгарович</h1>
+        <p class="header__subtitle">Студент ГУАП &middot; группа 4617</p>
+        <p class="header__subtitle">09.03.03 «Прикладная информатика»</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <div class="container">
+      <ul class="nav__list" id="navList">
+        <li><button class="nav__btn is-active" data-target="about">Обо мне</button></li>
+        <li><button class="nav__btn" data-target="program">Образовательная программа</button></li>
+        <li><button class="nav__btn" data-target="why">Почему я выбрал направление</button></li>
+        <li><button class="nav__btn" data-target="plans">Профессиональные планы</button></li>
+        <li><button class="nav__btn" data-target="skills">Интересы и навыки</button></li>
+        <li><button class="nav__btn" data-target="achievements">Достижения</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="container">
+
+      <!-- 1. Обо мне -->
+      <section class="section is-active" id="about">
+        <h2 class="section__title">Обо мне</h2>
+        <p class="section__text">
+          Меня зовут Амбарцумян Саргис Эдгарович, я студент ГУАП и учусь в группе 4617.
+          Моё направление подготовки — 09.03.03 «Прикладная информатика».
+        </p>
+        <p class="section__text">
+          Я обучаюсь по образовательной программе «Прикладной искусственный интеллект и наука о данных».
+          Эта программа связана с современными информационными технологиями и подготовкой специалистов,
+          способных работать с данными и интеллектуальными системами.
+        </p>
+        <div class="cards">
+          <div class="card">
+            <span class="card__label">ФИО</span>
+            <span class="card__value">Амбарцумян Саргис Эдгарович</span>
+          </div>
+          <div class="card">
+            <span class="card__label">Группа</span>
+            <span class="card__value">4617</span>
+          </div>
+          <div class="card">
+            <span class="card__label">Направление</span>
+            <span class="card__value">09.03.03 «Прикладная информатика»</span>
+          </div>
+          <div class="card">
+            <span class="card__label">Образовательная программа</span>
+            <span class="card__value">«Прикладной искусственный интеллект и наука о данных»</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Понимание образовательной программы -->
+      <section class="section" id="program">
+        <h2 class="section__title">Понимание образовательной программы</h2>
+        <p class="section__text">
+          Образовательную программу «Прикладной искусственный интеллект и наука о данных» я понимаю
+          как сочетание нескольких важных областей знаний: программирования, математики, анализа данных
+          и искусственного интеллекта.
+        </p>
+        <p class="section__text">
+          Такое сочетание открывает широкие возможности для разработки интеллектуальных систем
+          и решения самых разных задач с помощью современных технологий.
+        </p>
+        <div class="cards">
+          <div class="card">
+            <span class="card__value">Программирование</span>
+          </div>
+          <div class="card">
+            <span class="card__value">Математика</span>
+          </div>
+          <div class="card">
+            <span class="card__value">Анализ данных</span>
+          </div>
+          <div class="card">
+            <span class="card__value">Искусственный интеллект</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Почему я выбрал это направление -->
+      <section class="section" id="why">
+        <h2 class="section__title">Почему я выбрал это направление</h2>
+        <p class="section__text">
+          Искусственный интеллект привлёк меня своим стремительным развитием в последние годы.
+          Эта область быстро меняется и постоянно появляются новые технологии и решения.
+        </p>
+        <p class="section__text">
+          Кроме того, меня привлекают перспективы применения искусственного интеллекта в будущем
+          и возможность участвовать в создании новых технологий.
+        </p>
+      </section>
+
+      <!-- 4. Профессиональные планы -->
+      <section class="section" id="plans">
+        <h2 class="section__title">Профессиональные планы</h2>
+        <p class="section__text">
+          Пока я не определился с конкретной профессией в сфере IT, но хочу развиваться в этом направлении.
+          Особенно меня интересует разработка искусственного интеллекта.
+        </p>
+        <p class="section__text">
+          Планирую получать новые знания, развивать навыки программирования и набираться практического опыта.
+        </p>
+      </section>
+
+      <!-- 5. Интересы и навыки -->
+      <section class="section" id="skills">
+        <h2 class="section__title">Интересы и навыки</h2>
+        <p class="section__text">
+          Я знаком с языком программирования Python. До поступления в ГУАП обучался
+          в онлайн-школе «Егеленд».
+        </p>
+        <p class="section__text">
+          Собственных проектов пока нет, так как я только начинаю изучать IT.
+          В дальнейшем хочу изучать машинное обучение, анализ данных и разработку ИИ.
+        </p>
+        <div class="cards">
+          <div class="card">
+            <span class="card__label">Язык программирования</span>
+            <span class="card__value">Python</span>
+          </div>
+          <div class="card">
+            <span class="card__label">Подготовка</span>
+            <span class="card__value">Онлайн-школа «Егеленд»</span>
+          </div>
+          <div class="card">
+            <span class="card__label">Хочу изучать</span>
+            <span class="card__value">Машинное обучение, анализ данных, разработку ИИ</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Достижения -->
+      <section class="section" id="achievements">
+        <h2 class="section__title">Достижения</h2>
+        <p class="section__text">
+          Пока я не участвовал в олимпиадах, хакатонах и IT-конкурсах из-за небольшого опыта.
+        </p>
+        <p class="section__text">
+          Сейчас я сосредоточен на обучении и получении базовых знаний.
+          В будущем планирую участвовать в профильных мероприятиях и развивать свои навыки.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">Амбарцумян Саргис Эдгарович &middot; группа 4617 &middot; ГУАП</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
